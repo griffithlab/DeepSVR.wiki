@@ -11,8 +11,10 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
 
 
 ## Table of Contents
+
 <ol start="0">
   <li><strong>Chapter 0 - Background Information</strong></li>
+  <ol start="i">
     <li>[[Authors|Authors]]</li>
     <li>[[About|About]]</li>
     <li>[[Resources|Resources]]</li>
@@ -36,8 +38,9 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Manual Review Validation|Manual Review Validation]]</li>
     <li>[[Clinical Analysis|Clinical Analysis]]</li>
     <li>[[Re-review Analysis|Re-review Analysis]]</li>
-  <ol start="i">
+  </ol>
   <li><strong>Chapter 3 - Using DeepSVR (Deep Learning Model) </strong></li>
+  <ol start="i">  
     <li>[[Create the Classifier|Create the Classifier]]</li>
     <li>[[Prepare Your Data|Prepare Your Data]]</li>
     <li>[[Classify Your Data|Classify Your Data]]</li>
