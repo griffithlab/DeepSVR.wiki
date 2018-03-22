@@ -10,8 +10,8 @@ Malachi Griffith\*, Jason R. Walker, Nicholas C. Spies, Benjamin J. Ainscough, O
 E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
 
 
-#Table of Contents
-<ol start="0">
+## Table of Contents
+<ol start="">
   <li><strong>Chapter 0 - Background Information</strong></li>
     <li>[[Authors|Authors]]</li>
     <li>[[About|About]]</li>
