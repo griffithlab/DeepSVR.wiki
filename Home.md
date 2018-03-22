@@ -13,9 +13,10 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
 ## Table of Contents
 
 <ol start="0">
-  <li><strong>Chapter 0 - Background Information</strong></li>
+  <li><strong>Chapter 1 - Background Information</strong></li>
   <ol start="i">
     <li>[[Authors|Authors]]</li>
+    <li>[[Citation|Citation]]</li>
     <li>[[About|About]]</li>
     <li>[[Resources|Resources]]</li>
   </ol>
@@ -26,7 +27,7 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Manual Review for SVR|Manual Review for SVR]]</li>
     <li>[[Machine Learning Models for SVR|Machine Learning Models for SVR]]</li>
   </ol>
-  <li><strong>Chapter 2 - Methods and Analysis for Machine Learning Models </strong></li>
+  <li><strong>Chapter 3 - Methods and Analysis for Machine Learning Models </strong></li>
   <ol start="i">
     <li>[[Data Assembly|Data Assembly]]</li>
     <li>[[Logistic Regression Model|Logistic Regression Model]]</li>
@@ -39,7 +40,7 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Clinical Analysis|Clinical Analysis]]</li>
     <li>[[Re-review Analysis|Re-review Analysis]]</li>
   </ol>
-  <li><strong>Chapter 3 - Using DeepSVR (Deep Learning Model) </strong></li>
+  <li><strong>Chapter 4 - Using DeepSVR (Deep Learning Model) </strong></li>
   <ol start="i">  
     <li>[[Create the Classifier|Create the Classifier]]</li>
     <li>[[Prepare Your Data|Prepare Your Data]]</li>
