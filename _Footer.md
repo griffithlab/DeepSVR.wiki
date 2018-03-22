@@ -1,7 +1,7 @@
 **[Table of Contents](https://github.com/griffithlab/manual_review_classifier)**<br>
 
 Chapter 1 - Background Information: <br>
-[[Authors|Authors]] | [[Citation|Citation]] | [[About|About]] | [[Resources|Resources]] <br>
+[[Authors|Authors]] | [[Citation|Citation]] | [[About|About]] | [[Set-up|Set-up]] <br>
 
 Chapter 2 - Identification of Somatic Variants in Sequencing Data: <br>
 [[Automated Somatic Variant Calling|Automated Somatic Variant Calling]] | [[Somatic Variant Refinement (SVR)|Somatic Variant Refinement (SVR)]] |[[Manual Review for SVR|Manual Review for SVR]] | [[Machine Learning Models for SVR|Machine Learning Models for SVR]]<br>
