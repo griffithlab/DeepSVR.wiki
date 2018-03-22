@@ -1,4 +1,4 @@
-**[Table of Contents](https://github.com/griffithlab/manual_review_classifier)**<br>
+**[Table of Contents](https://github.com/griffithlab/manual_review_classifier/wiki)**<br>
 
 Chapter 1 - Background Information: <br>
 [[Authors|Authors]] | [[Citation|Citation]] | [[About|About]] | [[Set-up|Set-up]] <br>
