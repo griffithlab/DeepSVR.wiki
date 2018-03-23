@@ -5,7 +5,10 @@ To navigate this GitHub repo, it is necessary to install specific programs that 
 
 ### Jupyter Install
 
-Jupyter Notebooks is required to view the analysis in the `notebooks` directory. Methods for installing and accessing jupyter notebooks can be found [HERE](http://jupyter.org/install).
+Jupyter Notebooks is required to view the analysis in the `notebooks` directory. Methods for installing and accessing jupyter notebooks can be found at [http://jupyter.org/install](http://jupyter.org/install). We have copied the code here:
+
+`python3 -m pip install --upgrade pip`
+`python3 -m pip install jupyter`
 
 #### Dependencies of notebooks
 * Tensorflow 1.1.0
