@@ -11,7 +11,16 @@ Jupyter Notebooks is required to view the analysis in the `notebooks` directory.
 
 `python3 -m pip install jupyter`
 
-#### Dependencies of notebooks
+### Manual Review Environemnt
+Next, we will install the github repo and set up the conda environment. In your terminal, you must clone this github repo on your local drive and install the manual_review_classifier environment:
+
+`git clone git@github.com:griffithlab/manual_review_classifier.git`
+
+`cd manual_review_classifier`
+
+`pip install -e .`
+
+The dependencies of notebooks are:
 * Tensorflow 1.1.0
 * Keras 2.0.4
 * Scikit-learn 0.18.1
@@ -19,12 +28,3 @@ Jupyter Notebooks is required to view the analysis in the `notebooks` directory.
 * numpy 1.12.1
 * matplotlib 2.0.0
 * seaborn 0.7.1
-
-### Manual Review Environemnt
-In your terminal, you must clone this github repo on your local drive and install the manual_review_classifier environment:
-
-`git clone git@github.com:griffithlab/manual_review_classifier.git`
-
-`cd manual_review_classifier`
-
-`pip install -e .`
