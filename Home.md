@@ -24,8 +24,6 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
   <ol start="i">
     <li>[[Automated Somatic Variant Calling|Automated Somatic Variant Calling]]</li>
     <li>[[Somatic Variant Refinement (SVR)|Somatic Variant Refinement (SVR)]]</li>
-    <li>[[Manual Review for SVR|Manual Review for SVR]]</li>
-    <li>[[Machine Learning Models for SVR|Machine Learning Models for SVR]]</li>
   </ol>
   <li><strong>Chapter 3 - Methods and Analysis for Machine Learning Models </strong></li>
   <ol start="i">
