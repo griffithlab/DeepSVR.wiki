@@ -1,3 +1,3 @@
-## Automated Somatic Variant Callers
+### Automated Somatic Variant Callers
 
 Identification of somatic variants from aligned sequencing reads is an important step in the cancer genomic pipeline. The first step requires using automated somatic variant callers to statistically model sample purity, sequencing errors, zygosity, ploidy, and other factors. Several of these automated callers (e.g. Strelka, SAMtools, MuTect, VarScan, Sniper, etc.) are publicly available and can be readily used. In many instances, researcher and clinicians use multiple callers and take the intersection for identification of a preliminary list of potential somatic variants. Due to the high false positive rate associated with this method, it is recommended that variants identified using somatic variant caller(s) undergo a process called Somatic Variant Refinement. 
