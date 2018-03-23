@@ -1,7 +1,7 @@
 To navigate this GitHub repo, it is necessary to install specific programs that ensure compatibility. Please follow the directions below to install the following:
 1. Jupyter Notebook
 1. Manual Review Environment
-1. XXX
+1. Initiate Jupyter Notebook
 
 ### Jupyter Install
 
@@ -11,7 +11,7 @@ Jupyter Notebooks is required to view the analysis in the `notebooks` directory.
 
 `python3 -m pip install jupyter`
 
-### Manual Review Environemnt
+### Manual Review Environment
 Next, we will install the github repo and set up the conda environment. In your terminal, you must clone this github repo on your local drive and install the manual_review_classifier environment:
 
 `git clone git@github.com:griffithlab/manual_review_classifier.git`
@@ -28,3 +28,6 @@ The dependencies of notebooks are:
 * numpy 1.12.1
 * matplotlib 2.0.0
 * seaborn 0.7.1
+
+### Initiate Jupyter Notebook
+To navigate the repo, we suggest
