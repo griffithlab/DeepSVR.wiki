@@ -29,5 +29,14 @@ The dependencies of notebooks are:
 * matplotlib 2.0.0
 * seaborn 0.7.1
 
+To create a conda environment using the meta.yaml file use the following:
+
+<FIX THIS!!!!>
+`conda env create -f mr_class`
+
 ### Initiate Jupyter Notebook
-To navigate the repo, we suggest
+To navigate the repo, open your terminal, navigate to the manual_review_classifier repo, and initiate the manual_review_classifier environment using the following command: 
+
+`source activate mr_class`
+
+
