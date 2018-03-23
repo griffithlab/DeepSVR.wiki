@@ -3,4 +3,4 @@ To navigate this GitHub repo, it is necessary to install specific programs that 
 1. XXX
 1. XXX
 
-# Jupyter Install
+### Jupyter Install
