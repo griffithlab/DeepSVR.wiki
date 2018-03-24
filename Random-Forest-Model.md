@@ -1,4 +1,4 @@
-### Analysis of Logistic Regression Model
+### Analysis of Random Forest Model
 
 **Notebook**: 
 * [Random forest.ipynb](https://github.com/griffithlab/manual_review_classifier/blob/master/notebooks/Random%20forest.ipynb) 
