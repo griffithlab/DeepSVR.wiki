@@ -31,7 +31,7 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Logistic Regression Model|Logistic Regression Model]]</li>
     <li>[[Random Forest Model|Random Forest Model]]</li>
     <li>[[Deep Learning Model|Deep Learning Model]]</li>
-    <li>[[Feature Importance|Feature Importance]]</li>
+    <li>[[Model Evaluation|Model Evaluation]]</li>
     <li>[[Inter-reviewer Variability|Inter-reviewer Variability]]</li>
     <li>[[Orthogonal Validation|Orthogonal Validation]]</li>
     <li>[[Manual Review Validation|Manual Review Validation]]</li>
