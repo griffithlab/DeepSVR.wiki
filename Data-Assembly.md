@@ -10,7 +10,7 @@ This notebook contains the parsing of the bam-readcount files along with the ini
 
 
 **Data**: 
-* normal.zip from [/data/ file/ bam-read-counts/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/bam-read-counts)
+* normal.zip from [../data/ file/ bam-read-counts/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/bam-read-counts)
  
 
 **Summary of Analysis**:
