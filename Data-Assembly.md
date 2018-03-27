@@ -8,6 +8,7 @@ Preform pairwise comparisons between mutations in every sample to ensure that sa
 * [parse bam read count.ipynb](https://github.com/griffithlab/manual_review_classifier/blob/master/notebooks/parse%20bam%20read%20count.ipynb) - 
 This notebook contains the parsing of the bam-readcount files along with the initial pre-processing of the training dataset.
 
+
 **Data**: 
 * normal.zip from [../data/ file/ bam-read-counts/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/bam-read-counts)
  
