@@ -6,8 +6,8 @@
 **Data**: 
 * training_data.pkl from [../data/](https://github.com/griffithlab/manual_review_classifier/tree/master/data)
 * feature_import.pkl from [../data/deep_learning/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/random_forest)
-* sclc_train.pkl from [../data/independent_test](https://github.com/griffithlab/manual_review_classifier/tree/master/data/independent_test/)
-* sclc_call.pkl from [../data/independent_test](https://github.com/griffithlab/manual_review_classifier/tree/master/data/independent_test/)
+* sclc_train.pkl from [../data/independent_test/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/independent_test/)
+* sclc_call.pkl from [../data/independent_test/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/independent_test/)
 
 **Summary of Analysis**:
 
