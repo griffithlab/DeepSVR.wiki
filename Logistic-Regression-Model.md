@@ -9,4 +9,4 @@
 
 **Summary of Analysis**:
 
-Th
+Training data was read into the notebook. Validation data was removed from the training data and germline variants were relabeled as fail. Diseases were condensed by types. The features and labels were obtained from the training data and a random seed was set for reproducibility. The training data was split for cross-validation and the 2/3 of the data were used to train the model. Once the logistic regression parameters were set, the probabilities were generated and can be found in `../data/log_reg/threeclass_relu_probs.npy`. Accuracy profile, ROC curves, and reliability diagrams were created for both the internal training and the hold out test set.
