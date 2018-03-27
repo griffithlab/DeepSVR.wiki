@@ -7,7 +7,7 @@ Chapter 2 - Identification of Somatic Variants in Sequencing Data: <br>
 [[Automated Somatic Variant Calling|Automated Somatic Variant Calling]] | [[Somatic Variant Refinement (SVR)|Somatic Variant Refinement (SVR)]]<br>
 
 Chapter 3 - Methods and Analysis for Machine Learning Models: <br>
-[[Data Assembly|Data Assembly]] | [[Logistic Regression Model|Logistic Regression Model]] | [[Random Forest Model|Random Forest Model]] | [[Deep Learning Model|Deep Learning Model]] | [[Model Evaluation|Model Evaluation]] | [[Inter-reviewer Variability|Inter-reviewer Variability]] | [[Orthogonal Validation|Orthogonal Validation]] | [[Manual Review Validation|Manual Review Validation]] | [[Clinical Analysis|Clinical Analysis]] | [[Re-review Analysis|Re-review Analysis]]<br>
+[[Data Assembly|Data Assembly]] | [[Logistic Regression Model|Logistic Regression Model]] | [[Random Forest Model|Random Forest Model]] | [[Deep Learning Model|Deep Learning Model]] | [[Model Evaluation|Model Evaluation]] | [[Inter-reviewer Variability|Inter-reviewer Variability]] | [[Orthogonal Validation|Orthogonal Validation]] | [[Clinical Analysis|Clinical Analysis]] | [[Re-review Analysis|Re-review Analysis]]<br>
 
 Chapter 4 - Using DeepSVR : <br>
 [[Create the Classifier|Create the Classifier]] | [[Prepare Your Data|Prepare Your Data]] | [[Classify Your Data|Classify Your Data]]<br>
