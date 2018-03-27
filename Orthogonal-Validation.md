@@ -4,7 +4,7 @@
 * [AML31 validation analysis.ipynb](https://github.com/griffithlab/manual_review_classifier/blob/master/notebooks/AML31%20validation%20analysis.ipynb) 
 
 **Data**: 
-* training_data.pkl from [../data/(https://github.com/griffithlab/manual_review_classifier/tree/master/data)
+* training_data.pkl from [../data/](https://github.com/griffithlab/manual_review_classifier/tree/master/data)
 * train.pkl from [../data/aml31/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/aml31)
 * Supplemental_Dataset_3-PlatinumSnvList.tsv from [../data/aml31/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/aml31)
 
