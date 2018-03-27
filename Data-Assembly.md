@@ -13,4 +13,5 @@ This notebook contains the parsing of the bam-readcount files along with the ini
  
 
 **Summary of Analysis**:
+
 The data assembly requires converting raw bam-readcounts into a pickle file called [training_data.pkl](https://github.com/griffithlab/manual_review_classifier/blob/master/data/training_data.pkl), which can be found in the `../data/` directory in this repository. Before running these notebooks, you must first unzip the raw [normal.zip file](https://github.com/griffithlab/manual_review_classifier/tree/master/data/bam-read-counts) in the `../data/bam-read-counts/` directory. 
