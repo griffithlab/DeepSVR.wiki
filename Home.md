@@ -34,7 +34,6 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Model Evaluation|Model Evaluation]]</li>
     <li>[[Inter-reviewer Variability|Inter-reviewer Variability]]</li>
     <li>[[Orthogonal Validation|Orthogonal Validation]]</li>
-    <li>[[Clinical Analysis|Clinical Analysis]]</li>
     <li>[[Re-review Analysis|Re-review Analysis]]</li>
   </ol>
   <li><strong>Chapter 4 - Using DeepSVR (Deep Learning Model) </strong></li>
