@@ -18,7 +18,7 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Authors|Authors]]</li>
     <li>[[Citation|Citation]]</li>
     <li>[[About|About]]</li>
-    <li>[[Set-up|Set-up]]</li>
+    <li>[[Installation|Installation]]</li>
   </ol>
   <li><strong>Chapter 2 - Identification of Somatic Variants in Sequencing Data</strong></li>
   <ol start="i">
