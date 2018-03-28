@@ -6,6 +6,9 @@ The Deep Learning classifier presented in this manuscript has been stored as `mo
 python3 CreateClassifier.py \<training data path>
 * \<training data path> = the training data path should point to a .pkl file that has the features desired for model development. In our example, we have 59 features (no reviewers, diseases collapse to solid vs. liquid).
 
+### OUTPUT: 
+This command will replace the `model.h5` and the `deep_learning_classifier.json` in the `/DeepSVR/data/` directory. 
+
 ### EXAMPLE: 
 python3 CreateClassifier.py /data/training_data.pkl
 * This example will re-recreate the .json file stored in 
