@@ -1,4 +1,4 @@
-## Create a Deep Learning Classifier Using a pre-processed pickle file
+## Create a Deep Learning Classifier
 
 The Deep Learning classifier presented in this manuscript has been stored as a .json file in the `/DeepSVR/data/` directory, however, we have provided the ability to recreate the classifier using the `manual_review_classifier/data/training_data.pkl` file.
 
