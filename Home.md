@@ -39,7 +39,6 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
   <li><strong>Chapter 4 - Using DeepSVR (Deep Learning Model) </strong></li>
   <ol start="i">  
     <li>[[Create the Classifier|Create the Classifier]]</li>
-    <li>[[Prepare Your Data|Prepare Your Data]]</li>
     <li>[[Classify Your Data|Classify Your Data]]</li>
   </ol>
 </ol>
