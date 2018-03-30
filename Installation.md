@@ -12,7 +12,7 @@ Jupyter Notebooks is required to view the analysis in the `notebooks` directory.
 `python3 -m pip install jupyter`
 
 ### Manual Review Environment
-Next, we will install the github repo and set up the conda environment. In your terminal, you must clone this github repo on your local drive and install the manual_review_classifier environment:
+Next, we will install the github repository and set up the conda environment. In your terminal, clone this github repo on your local drive and install the manual_review_classifier environment:
 
 `git clone git@github.com:griffithlab/manual_review_classifier.git`
 
