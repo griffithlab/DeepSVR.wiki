@@ -1,6 +1,6 @@
 ### Deep Learning to Refine Somatic Variants in Cancer
 
-Welcome to the Machine Learning Approach for Somatic Variant Refinement! Use this page to navigate your way through our development and analysis of machine learning models that automate the variant refinement process. Each page has a link at the bottom to bring you back to this table of contents.
+Welcome to the Machine Learning Approach for Somatic Variant Refinement! Use this page to navigate through our development and analysis of machine learning models that automate the variant refinement process. Each page has a link at the bottom to bring you back to this table of contents.
  
 <!-- If you find the materials here or in that paper useful, please cite the following:
 
