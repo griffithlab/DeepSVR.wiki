@@ -18,7 +18,7 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Authors|Authors]]</li>
     <li>[[Citation|Citation]]</li>
     <li>[[About|About]]</li>
-    <li>[[Installation|Installation]]</li>
+    <li>[[Repository Installation|Repository Installation]]</li>
   </ol>
   <li><strong>Chapter 2 - Identification of Somatic Variants in Sequencing Data</strong></li>
   <ol start="i">
@@ -37,7 +37,8 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Re-review Analysis|Re-review Analysis]]</li>
   </ol>
   <li><strong>Chapter 4 - Using DeepSVR (Deep Learning Model) </strong></li>
-  <ol start="i">  
+  <ol start="i">
+    <li>[[DeepSVR Installation|DeepSVR Installation]]</li>
     <li>[[Create the Classifier|Create the Classifier]]</li>
     <li>[[Classify Your Data|Classify Your Data]]</li>
   </ol>
