@@ -1,42 +1,17 @@
-To navigate this GitHub repo, it is necessary to install specific programs that ensure compatibility. Please follow the directions below to install the following:
-1. Jupyter Notebook
-1. Manual Review Environment
-1. Initiate Jupyter Notebook
+## Get data
 
-### Jupyter Install
+[GRCh37 FASTA](ftp://ftp.ensembl.org/pub/grch37/release-91/fasta/homo_sapiens/dna/Homo_sapiens.GRCh37.dna.primary_assembly.fa.gz) 
 
-Jupyter Notebooks is required to view the analysis in the `notebooks` directory. Methods for installing and accessing jupyter notebooks can be found at [http://jupyter.org/install](http://jupyter.org/install). Installation instructions are copied here:
+(Prerequisite) Install bam-readcount
 
-`python3 -m pip install --upgrade pip`
+`install bam-readcount instructions`
 
-`python3 -m pip install jupyter`
+Install the package using the editable (`-e` option) mode for ease in development
 
-### Manual Review Environment
-Next, we will install the github repository and set up the conda environment. In your terminal, clone this github repo on your local drive and install the manual_review_classifier environment:
+`add bioconda stuff`
 
-`git clone git@github.com:griffithlab/manual_review_classifier.git`
+`install from bioconda`
 
-`cd manual_review_classifier`
+Test instalation 
 
-`pip install -e .`
-
-The dependencies of notebooks are:
-* Tensorflow 1.1.0
-* Keras 2.0.4
-* Scikit-learn 0.18.1
-* pandas 0.20.3
-* numpy 1.12.1
-* matplotlib 2.0.0
-* seaborn 0.7.1
-
-Use the following to create a conda environment using the meta.yaml file:
-
-<FIX THIS!!!!>
-`conda env create -f mr_class`
-
-### Initiate Jupyter Notebook
-To navigate the repo, open a terminal, navigate to the manual_review_classifier repo, and initiate the manual_review_classifier environment using the following command: 
-
-`source activate mr_class`
-
-
+`prepare_manual_review_classifier_data -h`
