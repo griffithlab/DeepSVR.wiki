@@ -5,7 +5,7 @@ Instructions on the [bam-readcount repository](https://github.com/genome/bam-rea
 
 `git clone https://github.com/genome/bam-readcount.git`
 
-`cmake /path/to/bam-readcount/repo`
+`cmake /path/to/bam-readcount/repo` <b>
 `make`
 
 
