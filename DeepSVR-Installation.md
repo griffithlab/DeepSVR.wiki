@@ -25,8 +25,9 @@ The classifier was built on GRCh37. To rebuild the classifier and to classify yo
 Create the classifier:
 
 `createclassifier -tfp data/training_data.pkl`
-<br>
-<br>
+
+***
+
 Classify variants for a test set (tst1):
 
 `deepsvr --no-header --no-skip_bam_readcount --sample-file-path data/samples.noheader.tsv  --solid_tumor --output-dir-path Output/`
