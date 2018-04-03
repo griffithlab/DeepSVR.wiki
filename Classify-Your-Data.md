@@ -36,5 +36,5 @@ python3 cli.py \<header?> \<bam-readcounts?> \<sample file path> \<solid tumor?>
 * \<output path>/predictions.csv = csv file with predictions for all input variables.
 
 ### EXAMPLE: 
-python3 cli.py --no-header --no-skip_bam_readcount --sample-file-path data/samples.noheader.tsv  --solid_tumor --output-dir-path Output/
+`deepsvr --no-header --no-skip_bam_readcount --sample-file-path data/samples.noheader.tsv  --solid_tumor --output-dir-path Output/`
 
