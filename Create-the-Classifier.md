@@ -10,5 +10,5 @@ createclassifier \<training data path>
 This command will replace the `model.h5` and the `deep_learning_classifier.json` in the `/DeepSVR/data/` directory. 
 
 ### EXAMPLE: 
-createclassifier -tfp data/training_data.pkl
+`createclassifier -tfp data/training_data.pkl`
 * This example will re-recreate the deep_learning_classifier.json file and the model.h5 stored in `/DeepSVR/data/`
