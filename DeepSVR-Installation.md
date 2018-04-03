@@ -1,13 +1,7 @@
 # Installation of manual_review_classifier repo
 ## Install the bam-readcount dependency
 
-Instructions on the [bam-readcount repository](https://github.com/genome/bam-readcount#build-instructions)
-
-`git clone https://github.com/genome/bam-readcount.git`
-
-`cmake /path/to/bam-readcount/repo`
-
-`make`
+Instructions on installing the [bam-readcount repository](https://github.com/genome/bam-readcount#build-instructions)
 
 
 ## Install the package
