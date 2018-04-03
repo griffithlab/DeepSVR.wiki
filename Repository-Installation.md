@@ -12,4 +12,4 @@ Instructions on the [bam-readcount repository](https://github.com/genome/bam-rea
 `prepare_manual_review_classifier_data -h`
 
 ## Test
-To run tests Download GRCH37 fasta and fasta index file to home directory as '~/grch37.fa' and '~/grch37.fa.fai'
+To run tests Download GRCH37 fasta and fasta index file to home directory as '\~/grch37.fa' and '\~/grch37.fa.fai'
