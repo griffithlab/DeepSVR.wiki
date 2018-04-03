@@ -1,4 +1,4 @@
-# Installation of manual_review_classifier repo
+# Installation of deepsvr package
 ## Install the bam-readcount dependency
 
 Instructions on installing the [bam-readcount repository](https://github.com/genome/bam-readcount#build-instructions)
