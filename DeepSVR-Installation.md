@@ -20,10 +20,4 @@ Instructions on the [bam-readcount repository](https://github.com/genome/bam-rea
 [GRCh37 FASTA](ftp://ftp.ensembl.org/pub/grch37/release-91/fasta/homo_sapiens/dna/Homo_sapiens.GRCh37.dna.primary_assembly.fa.gz) 
 
 
-## Test installation
-
-`prepare_manual_review_classifier_data -h`
-
-
-
 
