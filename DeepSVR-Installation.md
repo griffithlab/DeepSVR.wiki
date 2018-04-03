@@ -1,4 +1,7 @@
 # Installation of deepsvr package
+
+## Ensure that the repo is installed see [Repository Installation](https://github.com/griffithlab/DeepSVR/wiki/Repository-Installation)
+
 ## Install the bam-readcount dependency
 
 Instructions on installing the [bam-readcount repository](https://github.com/genome/bam-readcount#build-instructions)
