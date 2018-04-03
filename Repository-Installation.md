@@ -1,13 +1,13 @@
 # Installation of manual_review_classifier repo
-## Install the package using the editable (-e option) mode for ease in development
+## Install the bam-readcount dependency
 
-`git clone [manual_review_classifier_link]`
+Instructions on the [bam-readcount repository](https://github.com/genome/bam-readcount#build-instructions)
 
-`cd manual_review_classifier`
+## Install the package
 
-`pip install -e .`
+`pip install deepsvr`
 
-## Test instalation
+## Test installation
 
 `prepare_manual_review_classifier_data -h`
 
