@@ -1,4 +1,5 @@
 # Installation of deepsvr package
+*Note: Please ensure that you are running these commands using python3 or greater.*
 
 ## 1) Ensure that the repo is installed see [Repository Installation](https://github.com/griffithlab/DeepSVR/wiki/Repository-Installation)
 
@@ -20,8 +21,6 @@ The classifier was built on GRCh37. To rebuild the classifier and to classify yo
 If you do not store the FASTA file in the home directory, you must change the last column in data/samples.noheader.tsv to test the data (see below).
 
 ## 5) Test Commands
-
-Note: Please ensure that you are running these commands using python3 or greater.
 
 Create the classifier:
 
