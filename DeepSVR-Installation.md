@@ -21,6 +21,8 @@ If you do not store the FASTA file in the home directory, you must change the la
 
 ## 5) Test Commands
 
+Note: Please ensure that you are running these commands using python3 or greater.
+
 Create the classifier:
 
 `createclassifier -tfp data/training_data.pkl`
