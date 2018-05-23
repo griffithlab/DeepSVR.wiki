@@ -8,7 +8,10 @@ With HTTPS -
 With SSH - 
 `git clone git@github.com:griffithlab/DeepSVR.git`
 
+Change to DeepSVR repository
 `cd DeepSVR`
+
+Install Program
 `pip install -e .`
 
 To install and use the DeepSVR tool for classifying variants see [DeepSVR Installation](https://github.com/griffithlab/DeepSVR/wiki/DeepSVR-Installation).
