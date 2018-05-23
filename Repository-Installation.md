@@ -9,7 +9,7 @@ With SSH -
 `git clone git@github.com:griffithlab/DeepSVR.git`
 
 Change to DeepSVR repository
-`cd DeepSVR`
+`cd DeepSVR/manual_review_classifier`
 
 Install Program
 `pip install -e .`
