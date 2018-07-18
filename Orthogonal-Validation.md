@@ -12,14 +12,14 @@
 
 **Summary of Analysis**:
 
-* AML31 Analysis
+### 1) AML31 Analysis
 Training data was read into the AML31 notebook. The AML31 case (H_KA-452198) was removed from the training data. Germline variants in the training data were relabeled as fail. Diseases were condensed by types. Training labels were obtained for model training.
 
 AML31 data was read into the notebook. Disease types were added, and reviewers were removed. AML31 variants (platinum) were read into the notebook for validation.
 
 The deep learning model was trained using the KerasClassifier. Deep learning model predictions for the AML31 data were obtained. AML31 predictions from the deep learning model were indexed against the platinum list and AUC metrics were obtained. The random forest learning model was trained using the RandomForestCLassifier. AML31 predictions from the random forest model were indexed against the platinum list and AUC metrics were obtained. ROC AUC curves for both models were plotted using matplotlib.
 
-* TCGA Analysis
+### 2) TCGA Analysis
 Training data was read into the TCGA notebook. Germline variants in the training data were relabeled as fail. Diseases were condensed by types. Training labels were obtained for model training.
 
 The deep learning model was trained using the KerasClassifier. Deep learning model predictions for the TCGA data, parsed by tumor type, were obtained. TCGA predictions from the deep learning model were indexed against recommendations by Ellrott et. al. (2018) and AUC metrics were obtained. Boxplots for sensitivity, specificity, and medial AUC were obtained. 
