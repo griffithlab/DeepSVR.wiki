@@ -8,7 +8,7 @@
 * training_data.pkl from [../data/](https://github.com/griffithlab/manual_review_classifier/tree/master/data)
 * train.pkl from [../data/aml31/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/aml31)
 * Supplemental_Dataset_3-PlatinumSnvList.tsv from [../data/aml31/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/aml31)
-* Pickle files for all tumors from (https://github.com/griffithlab/manual_review_classifier/tree/master/data/orthogonal_test/*/)
+* Pickle files for all tumors from [../data/orthogonal_test/](https://github.com/griffithlab/manual_review_classifier/tree/master/data/orthogonal_test/)
 
 **Summary of Analysis**:
 
