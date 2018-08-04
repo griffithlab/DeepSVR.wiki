@@ -25,8 +25,8 @@
 
 ### OUTPUT:
 
-1) model/deepsvr_model.json (model stored as json file)
+1) **JSON Model** - model/deepsvr_model.json
 
-2) model/deepsvr_model_weights.h5 (model weights)
+2) **Model Weights**  - model/deepsvr_model_weights.h5
 
 
