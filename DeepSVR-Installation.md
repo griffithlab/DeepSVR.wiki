@@ -1,7 +1,7 @@
 # Installation of deepsvr package
 *Note: Please ensure that you are running these commands using python3 or greater.*
 
-### 2) Clone the DeepSVR GitHub Repo see [Repository](https://github.com/griffithlab/DeepSVR/wiki/Repository-Installation)
+### 2) Clone the DeepSVR GitHub Repo see [Repository - Installation](https://github.com/griffithlab/DeepSVR/wiki/Repository-Installation)
 
 ### 2) Install Anaconda see [Downloads - Anaconda](https://www.anaconda.com/download/)
 
