@@ -40,6 +40,7 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
   <ol start="i">
     <li>[[DeepSVR Installation|DeepSVR Installation]]</li>
     <li>[[Create the Classifier|Create the Classifier]]</li>
-    <li>[[Classify Your Data|Classify Your Data]]</li>
+    <li>[[Prepare Data|Prepare Data]]</li>
+    <li>[[Classify Data|Classify Data]]</li>
   </ol>
 </ol>
