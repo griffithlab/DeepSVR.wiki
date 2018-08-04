@@ -1,7 +1,8 @@
 ## Prepare Data for Classification
 `deepsvr prepare_data --help`
 
-### USAGE: deepsvr prepare_data [OPTIONS]
+### USAGE: 
+**deepsvr prepare_data [OPTIONS]**
 
 | command  | full command  | type         |  description |
 |----------|---------------|--------------|--------------|
@@ -13,7 +14,7 @@
 
 ### EXAMPLE: 
 `mkdir test/`  
-
+  
 `deepsvr prepare_data --header --no-skip_bam_readcount -sfp DeepSVR/deepsvr/tests/test_data/prepare_data/samples.tsv -odp test/`
 
 ### OUTPUT: 
