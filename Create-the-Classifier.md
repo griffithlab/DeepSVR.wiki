@@ -22,3 +22,11 @@
 `mkdir model/`  
 
 `deepsvr train_classifier -tfp DeepSVR/data/DeepSVR_Classifier/training_data_features.pkl -lfp DeepSVR/data/DeepSVR_Classifier/training_data_call.pkl -mop model/ -wop model/`
+
+### OUTPUT:
+
+1) model/deepsvr_model.json (model stored as json file)
+
+2) model/deepsvr_model_weights.h5 (model weights)
+
+
