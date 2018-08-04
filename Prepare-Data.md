@@ -1,4 +1,4 @@
-## Create a Deep Learning Classifier
+## Prepare Data for Classification
 `deepsvr prepare_data --help`
 
 ### USAGE: deepsvr classify_data [OPTIONS]
