@@ -14,11 +14,11 @@
 
 ### INSTRUCTIONS: 
 
-* For the **Training File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Training Data Pickle File](https://github.com/griffithlab/DeepSVR/blob/master/data/DeepSVR_Classifier/training_data_features.pkl)  
-`wget https://github.com/griffithlab/DeepSVR/blob/master/data/DeepSVR_Classifier/training_data_features.pkl`
+* For the **Training File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Training Data Pickle File](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/training_data/)  
+`wget https://github.com/griffithlab/DeepSVR/blob/master/deepsvr/tests/test_data/training_data/train.pkl`
   
-* For the **Label File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Calls Pickle File](https://github.com/griffithlab/DeepSVR/blob/master/data/DeepSVR_Classifier/training_data_call.pkl)  
-`wget https://github.com/griffithlab/DeepSVR/blob/master/data/DeepSVR_Classifier/training_data_call.pkl`
+* For the **Label File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Calls Pickle File](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/training_data/)  
+`wget https://github.com/griffithlab/DeepSVR/blob/master/deepsvr/tests/test_data/training_data/call.pkl`
 
 ### EXAMPLE: 
 
