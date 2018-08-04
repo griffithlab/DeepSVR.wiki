@@ -14,9 +14,12 @@
 
 ### INSTRUCTIONS: 
 
-For the **Training File Path**, recommend using the data provided in the DeepSVR GitHub Repository: [Training Data Pickle File](https://github.com/griffithlab/DeepSVR/blob/master/data/training_data.pkl)
-`wget https://github.com/griffithlab/DeepSVR/raw/master/data/training_data.pkl`
+* For the **Training File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Training Data Pickle File](https://github.com/griffithlab/DeepSVR/blob/master/data/DeepSVR_Classifier/training_data_features.pkl)  
+`wget https://github.com/griffithlab/DeepSVR/blob/master/data/DeepSVR_Classifier/training_data_features.pkl`
+  
+* For the **Label File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Calls Pickle File](https://github.com/griffithlab/DeepSVR/blob/master/data/DeepSVR_Classifier/training_data_call.pkl)  
+`wget https://github.com/griffithlab/DeepSVR/blob/master/data/DeepSVR_Classifier/training_data_call.pkl`
 
 ### EXAMPLE: 
 
-deepsvr classify_data -tfp training_data.pkl -lfp
+deepsvr train_classifier -tfp training_data_features.pkl -lfp training_data_call.pkl
