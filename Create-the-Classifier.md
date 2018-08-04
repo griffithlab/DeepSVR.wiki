@@ -12,8 +12,11 @@
 | -wop  |  --weights-out-file-path |  TEXT | Specify output file path for model weights file(default:data/deepsvr_model_weights.h5)  |
 
 
-### OUTPUT: 
+### INSTRUCTIONS: 
 
+For the **Training File Path**, recommend using the data provided in the DeepSVR GitHub Repository: [Training Data Pickle File](https://github.com/griffithlab/DeepSVR/blob/master/data/training_data.pkl)
+`wget https://github.com/griffithlab/DeepSVR/raw/master/data/training_data.pkl`
 
 ### EXAMPLE: 
 
+deepsvr classify_data -tfp training_data.pkl -lfp
