@@ -1,7 +1,7 @@
 ## Prepare Data for Classification
 `deepsvr prepare_data --help`
 
-### USAGE: deepsvr classify_data [OPTIONS]
+### USAGE: deepsvr prepare_data [OPTIONS]
 
 | command  | full command  | type         |  description |
 |----------|---------------|--------------|--------------|
