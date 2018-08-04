@@ -18,9 +18,11 @@
 
 ### OUTPUT: 
 
-1) **Readcounts File** - directory with normal readcounts, tumor readcounts, and sites evaluated
+1) **Readcounts/** - directory with normal readcounts, tumor readcounts, and sites evaluated
 
 2) **train.pkl** - features pickle file
  
 3) **call.pkl** - call pickle file
+
+4) **tst1.review.one_based**
 
