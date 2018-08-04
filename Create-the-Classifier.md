@@ -1,7 +1,8 @@
 ## Create a Deep Learning Classifier
 `deepsvr train_classifier --help`
 
-### USAGE: deepsvr classify_data [OPTIONS]
+### USAGE: 
+**deepsvr classify_data [OPTIONS]**
 
 | command  | full command  | type  |  description |
 |---|---|---|---|
