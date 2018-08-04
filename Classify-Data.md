@@ -1,4 +1,4 @@
-## Create a Deep Learning Classifier
+## Classify Data
 `deepsvr classify_data --help`
 
 ### USAGE: deepsvr classify_data [OPTIONS]
@@ -12,9 +12,10 @@
 | -pop  |  --predictions-out-path |  TEXT | Specify the file path for the predictions tab separated file.  |
 
 
-### OUTPUT: 
-This command will replace the `model.h5` and the `deep_learning_classifier.json` in the `/DeepSVR/data/` directory. 
 
 ### EXAMPLE: 
-`createclassifier -tfp data/training_data.pkl`
-* This example will re-recreate the deep_learning_classifier.json file and the model.h5 stored in `/DeepSVR/data/`
+`deepsvr classify_data -pdp test/train.pkl -mfp model/deepsvr_model.json -mwp model/deepsvr_model_weights.h5 -pop predictions.tsv`
+
+
+### OUTPUT: 
+1) **predictions.tsv** - Tab separated file with output predictions for three labels (Somatic, Ambiguous, Fail), Maximum prediction, and Final Call.
