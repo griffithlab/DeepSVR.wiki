@@ -11,5 +11,5 @@
 ### 3) Install DeepSVR see [BioConda - DeepSVR](https://anaconda.org/bioconda/deepsvr)
 `conda install deepsvr`
 
-### 3) Test installation and view DeepSVR options
+### 4) Test installation and view DeepSVR options
 `deepsvr --help`
