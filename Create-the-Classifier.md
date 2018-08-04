@@ -21,7 +21,7 @@
 ### EXAMPLE: 
 `mkdir model/`  
 
-`deepsvr train_classifier -tfp DeepSVR/data/DeepSVR_Classifier/training_data_features.pkl -lfp DeepSVR/data/DeepSVR_Classifier/training_data_call.pkl -mop model/ -wop model/`
+`deepsvr train_classifier -tfp /DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_features.pkl -lfp /DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_call.pkl -mop model/ -wop model/`
 
 ### OUTPUT:
 
