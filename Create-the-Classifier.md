@@ -1,10 +1,16 @@
 ## Create a Deep Learning Classifier
+`deepsvr classify_data --help`
 
-The Deep Learning classifier presented in this manuscript has been stored as `model.h5` in the `/DeepSVR/data/` directory. This directory also contains the `deep_learning_classifier.json`, which  required to run the model. however, we have provided the ability to recreate the classifier using the `manual_review_classifier/data/training_data.pkl` file.
+### USAGE: deepsvr classify_data [OPTIONS]
 
-### USAGE:
-createclassifier \<training data path>
-* \<training data path> = the training data path should point to a .pkl file that has the features desired for model development. In our example, we have 59 features (no reviewers, diseases collapse to solid vs. liquid).
+| command  | full command  | type  |  description |
+|---|---|---|---|
+| -h  | --help  |   | Show this message and exit.  |
+| -pdp  | --prepared-data-path  |  TEXT | Specify the 'train.pkl' file produced by the 'prepare_data' to perform inference on. Ignore the call.pkl used in training classifiers. |
+| -mfp  | --model-file-path  | TEXT  | Specify the file path for the model json file. Created by the train_classifier command.  |
+| -mwp  |  --model-weights-path | TEXT  | Specify the file path for the model weights file. Created by the train_classifier command.  |
+| -pop  |  --predictions-out-path |  TEXT | Specify the file path for the predictions tab separated file.  |
+
 
 ### OUTPUT: 
 This command will replace the `model.h5` and the `deep_learning_classifier.json` in the `/DeepSVR/data/` directory. 
