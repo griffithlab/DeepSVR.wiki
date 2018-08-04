@@ -19,5 +19,6 @@
 * For the **Label File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Calls Pickle File](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/training_data/) 
 
 ### EXAMPLE: 
+`mkdir model/`  
 
-deepsvr train_classifier -tfp training_data_features.pkl -lfp training_data_call.pkl
+`deepsvr train_classifier -tfp DeepSVR/data/DeepSVR_Classifier/training_data_features.pkl -lfp DeepSVR/data/DeepSVR_Classifier/training_data_call.pkl -mop model/ -wop model/`
