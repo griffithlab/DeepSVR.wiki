@@ -23,6 +23,3 @@
 2) **train.pkl** - features pickle file
  
 3) **call.pkl** - call pickle file
-
-4) **tst1.review.one_based**
-
