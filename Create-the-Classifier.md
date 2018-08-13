@@ -8,14 +8,16 @@ After DeepSVR has been successfully installed on your computer, the next step is
 
 ### Input 1: Prepared Data
 
-The prepared data should be a data frame stored as a [Pickle Module](https://docs.python.org/2/library/pickle.html). Each row in the pickle file represents a single variant such that the length of the pickle file describes the total number of variants that will be used to train the model. For each variant, there should be 59 columns. Each column corresponds to a features associated with the variant. A description of these features can be found in [Supplementary Table 1](https://docs.google.com/spreadsheets/d/13AWc8zilijCb7TMBOLwaETfiK3OBECX4cGxAwEkGrDE/edit?usp=sharing)
+The prepared data should be a dataframe stored as a [Pickle Module](https://docs.python.org/2/library/pickle.html). Each row in the pickle file represents a single variant such that the length of the pickle file describes the total number of variants that will be used to train the model. For each variant, there should be 59 columns. Each column corresponds to a features associated with the variant. A description of these features can be found in [Supplementary Table 1](https://docs.google.com/spreadsheets/d/13AWc8zilijCb7TMBOLwaETfiK3OBECX4cGxAwEkGrDE/edit?usp=sharing)
 
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Create_Classifier_1.jpg)
 
 
 ### Input 2: Manual Review Calls
 
+Manual review calls should also be in a dataframe stored as a Pickle Module. Each row in the manual review calls pickle file should correspond to the row in the prepared data pickle file. Therefore, both files should have the same length. However, the manual review calls file should consist of only the index, which describes the variant, and a single column, which describes the manual review label associated with that variant.
 
+![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Create_Classifier_2.jpg)
 
 ### Input 3: Path to Model Output File
 
