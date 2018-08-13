@@ -23,10 +23,13 @@ The Label File Path should be a path that directs the command to manual review l
 
 Execution of this command will result in two outputs. The first is a [JavaScript Object Notation File](https://en.wikipedia.org/wiki/JSON) (.json), which stores model characteristics. The second is a [Hierarchical Data Format File](https://en.wikipedia.org/wiki/Hierarchical_Data_Format) (.h5), which stores classifier weights. The model output file path is a path to the place where you want to store these files.
 
-`deepsvr train_classifier --help`
-
 ### Usage: 
-**deepsvr classify_data [OPTIONS]**
+**deepsvr classify_data [OPTIONS]**  
+
+To view the usage documents execute the following command:  
+`deepsvr train_classifier --help`  
+
+For reference, we have provided the usage documents here:  
 
 | command  | full command  | type  |  description |
 |---|---|---|---|
@@ -39,19 +42,26 @@ Execution of this command will result in two outputs. The first is a [JavaScript
 
 ### Example: 
 
+We have provided a tutorial for training a deep learning model using the 41,832 variants described in the manuscript. To create this model, please follow the commands below:  
+
 * For the **Training File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Training Data Pickle File](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/create_classifier/) 
   
 * For the **Label File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Calls Pickle File](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/create_classifier/) 
 
-### EXAMPLE: 
+First, we must create an output file path for the H5 weights and the JSON model. We recommend making a directory called model:  
+
+`cd DeepSVR/deepsvr/tests/`  
+
 `mkdir model/`  
+
+Next, we can train the classifier using the training_data_features.pkl and the training_data_call.pkl labels, which will be stored in the model/ directory:  
 
 `deepsvr train_classifier -tfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_features.pkl -lfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_call.pkl -mop model/ -wop model/`
 
-### OUTPUT:
+### Output:
+
+As mentioned, the output will be a JSON model and model weights stored as an H5 file. These files should be stored in the model directory created using the commands above:
 
 1) **model/deepsvr_model.json** - Model stored as JSON
 
 2) **model/deepsvr_model_weights.h5** - Stored weights for trained model
-
-
