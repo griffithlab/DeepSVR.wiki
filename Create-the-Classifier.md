@@ -1,4 +1,25 @@
 ## Create a Deep Learning Classifier
+
+After DeepSVR has been successfully installed on your computer, the next step is to train a machine learning classifier that can be used to classify your own data. Creating a machine learning classifier takes three inputs:
+
+* Prepared Data
+* Manual Review Calls
+* Path to Model Output File
+
+### Input 1: Prepared Data
+
+The prepared data should be a data frame stored as a [Pickle Module](https://docs.python.org/2/library/pickle.html). Each row in the pickle file represents a single variant such that the length of the pickle file describes the total number of variants that will be used to train the model. For each variant, there should be 59 columns. Each column corresponds to a features associated with the variant. A description of these features can be found in [Supplementary Table 1](https://docs.google.com/spreadsheets/d/13AWc8zilijCb7TMBOLwaETfiK3OBECX4cGxAwEkGrDE/edit?usp=sharing)
+
+![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Create_Classifier_1.jpg)
+
+
+### Input 2: Manual Review Calls
+
+
+
+### Input 3: Path to Model Output File
+
+
 `deepsvr train_classifier --help`
 
 ### USAGE: 
