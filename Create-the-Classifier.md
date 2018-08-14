@@ -1,6 +1,7 @@
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Create_Classifier_Header.jpg)
 
-This module will describe the steps required to create the Deep Learning Classifier using the original data described in the manuscript. We will first give background on building a deep learning model to automate somatic variant refinement. This includes describing the features and labels that are important for this exercise. We will then describe the input files that will be used to create the classifier. We also provide an example of how to build the deep learning model using data derived from this GitHub. Finally, we will describe the output files that will be used to classify your data in subsequent chapters.
+Chapter 4.2 - Creating the Classifier will describe the steps required to create the Deep Learning Classifier using the original data described in the manuscript. We will first give background on building a deep learning model to automate somatic variant refinement. This includes describing the features and labels that are important for this module. We will then describe the input files that will be used to create the classifier. We also provide an example of how to build the deep learning model using data derived from this GitHub. Finally, we will describe the output files that will be used to classify your data in subsequent chapters.
+<br>
 
 ### Introduction to the Deep Learning Classifier
 
@@ -12,6 +13,7 @@ Currently, in the massively parallel sequencing pipeline, somatic variant refine
 To date, we have collected over 41,000 variants with both sequencing data and manual review labels. While many of these data have been made publicly available, there are a variety of reason prohibiting us from starting with the raw sequencing data for classifier development. First, data required to develop the machine learning model are derived from ~900 BAM files, which is too large to store on public servers or locally. Second, many of the samples used in this analysis are not available due to either lack of publication or HIPAA reasons. Finally, until recently, manual review of variants derived from automated somatic variant callers was not standardized, therefore, the manual review files contain variant calls that are not compatible with our classifier.
 
 Given these limitations, we have condensed the large inputs into pre-prepared data files that allow us to create the classifier. These prepared data files will be described in detail below.
+<br>
 
 ### Input Files
 
@@ -21,21 +23,21 @@ Given these limitations, we have condensed the large inputs into pre-prepared da
 
 #### Command Input 1: Path to Original Training File
 
-The Path to Original Training File (i.e., training file path, -tfp) should direct the command to data that will be used to train the model. These prepared data should be a dataframe stored as a [Pickle Module](https://docs.python.org/2/library/pickle.html). Each row in the pickle file represents a single variant such that the length of the pickle file describes the total number of variants that will be used to train the model. For each variant, there should be 59 columns. Each column corresponds to a features associated with the variant. A description of these features can be found in [Supplementary Table 1](https://docs.google.com/spreadsheets/d/13AWc8zilijCb7TMBOLwaETfiK3OBECX4cGxAwEkGrDE/edit?usp=sharing)
+The Path to Original Training File (i.e., --training-file-path, -tfp) should direct the command to prepared data that will be used to train the model. These prepared data should be a dataframe stored as a [Pickle Module](https://docs.python.org/2/library/pickle.html). Each row in the pickle file represents a single variant such that the length of the pickle file describes the total number of variants that will be used to train the model. For each variant, there should be 59 columns. Each column corresponds to a features associated with the variant. A description of these features can be found in [Supplementary Table 1](https://docs.google.com/spreadsheets/d/13AWc8zilijCb7TMBOLwaETfiK3OBECX4cGxAwEkGrDE/edit?usp=sharing)
 
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Create_Classifier_1.jpg)
 
 
 #### Command Input 2: Path to Original Call Files
 
-The Label File Path should be a path that directs the command to manual review labels associated with the variants used to train the model. These manual review labels should also be in a dataframe stored as a Pickle Module. Each row in the manual review calls pickle file should correspond to the row in the prepared data pickle file (i.e. index should  be equivalent). As a result, both files should have the same length. However, the manual review calls file should consist of only the index, which describes the variant, and a single column, which describes the manual review label associated with that variant. This column will provide the labels used by the machine learning model during model training.
+The Path to Original Call Files (i.e., --label-file-path, -lfp) should be a path that directs the command to manual review labels associated with the variants used to train the model. These manual review labels should also be in a dataframe stored as a Pickle Module. Each row in the original call file should correspond to the row in the prepared data pickle file (i.e., index should  be equivalent). As a result, both files should have the same length. However, the original call file should consist of only the index, which describes the variant, and a single column, which describes the manual review label associated with that variant. This column will provide the labels used by the machine learning model during model training.
 
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Create_Classifier_2.jpg)
 
 #### Command Input 3: Path for Model / Weights Output
 
-Execution of this command will result in two outputs. The first is a [JavaScript Object Notation File](https://en.wikipedia.org/wiki/JSON) (.json), which stores model characteristics. The second is a [Hierarchical Data Format File](https://en.wikipedia.org/wiki/Hierarchical_Data_Format) (.h5), which stores classifier weights. The model output file path is a path to the place where you want to store these files.
-
+The Path for Model / Weights Output (i.e., --model-out-file-path, -mop; and --weights-out-file-path, -wop) should be a path that directs the command to where the two outputs will be stored. These outputs will be called in subsequent commands to classify your own data.
+<br>
 
 ### Example: 
 
@@ -54,6 +56,7 @@ First, we must create an output file path for the H5 weights and the JSON model.
 Next, we can train the classifier using the training_data_features.pkl and the training_data_call.pkl labels, which will be stored in the model/ directory:  
 
 `deepsvr train_classifier -tfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_features.pkl -lfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_call.pkl -mop model/ -wop model/`
+<br>
 
 ### Output Files
 
