@@ -21,22 +21,6 @@ The Label File Path should be a path that directs the command to manual review l
 
 Execution of this command will result in two outputs. The first is a [JavaScript Object Notation File](https://en.wikipedia.org/wiki/JSON) (.json), which stores model characteristics. The second is a [Hierarchical Data Format File](https://en.wikipedia.org/wiki/Hierarchical_Data_Format) (.h5), which stores classifier weights. The model output file path is a path to the place where you want to store these files.
 
-### Usage: 
-**deepsvr classify_data [OPTIONS]**  
-
-To view the usage documents execute the following command:  
-`deepsvr train_classifier --help`  
-
-For reference, we have provided the usage documents here:  
-
-| command  | full command  | type  |  description |
-|---|---|---|---|
-| -h  | --help  |   | Show this message and exit.  |
-| -tfp  | --training-file-path  |  TEXT | Specify the pickle file produced by the 'prepare_data' command to be used to train a new classifier. |
-| -lfp  | --label-file-path  | TEXT  | Specify the label (manual review call) pickle file produced by the 'prepare_data' command to be used to train a new classifier  |
-| -mop  |  --model-out-file-path | TEXT  | Specify output file path for model json file(default:./deepsvr_model.json)  |
-| -wop  |  --weights-out-file-path |  TEXT | Specify output file path for model weights file(default:data/deepsvr_model_weights.h5)  |
-
 
 ### Example: 
 
