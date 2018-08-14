@@ -36,11 +36,15 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Orthogonal Validation|Orthogonal Validation]]</li>
     <li>[[Re-review Analysis|Re-review Analysis]]</li>
   </ol>
-  <li><strong>Chapter 4 - Using DeepSVR (Deep Learning Model) </strong></li>
+  <li><strong>Chapter 4 - DeepSVR Example </strong></li>
   <ol start="i">
     <li>[[DeepSVR Installation|DeepSVR Installation]]</li>
     <li>[[Create the Classifier|Create the Classifier]]</li>
     <li>[[Prepare Data|Prepare Data]]</li>
     <li>[[Classify Data|Classify Data]]</li>
+  <li><strong>Chapter 5 - DeepSVR Usage Documents </strong></li>
+  <ol start="i">
+    <li>[[DeepSVR Installation|DeepSVR Installation]]</li>
+    <li>[[Usage Documents|Usage Documents]]</li>
   </ol>
 </ol>
