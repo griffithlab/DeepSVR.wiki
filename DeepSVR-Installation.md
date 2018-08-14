@@ -31,7 +31,7 @@ Once Anaconda has been installed. You must add the following channels to your co
 
 ### 4) Install DeepSVR see [BioConda - DeepSVR](https://anaconda.org/bioconda/deepsvr)
 
-Finally, once the environment is set-up, you can install the DeepSVR Package through the bioconda channel using the following command:
+Finally, once the environment is set-up, you can install the DeepSVR Package through the bioconda channel using the following command:  
 
 `conda install deepsvr`
 
