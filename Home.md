@@ -42,6 +42,7 @@ E-mail: obigriffith[AT]wustl.edu, swamidass[AT]wustl.edu -->
     <li>[[Create the Classifier|Create the Classifier]]</li>
     <li>[[Prepare Data|Prepare Data]]</li>
     <li>[[Classify Data|Classify Data]]</li>
+  </ol>
   <li><strong>Chapter 5 - DeepSVR Usage Documents </strong></li>
   <ol start="i">
     <li>[[DeepSVR Installation|DeepSVR Installation]]</li>
