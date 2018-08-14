@@ -10,7 +10,7 @@ Chapter 3 - Methods and Analysis for Machine Learning Models: <br>
 [[Data Assembly|Data Assembly]] | [[Logistic Regression Model|Logistic Regression Model]] | [[Random Forest Model|Random Forest Model]] | [[Deep Learning Model|Deep Learning Model]] | [[Model Evaluation|Model Evaluation]] | [[Inter-reviewer Variability|Inter-reviewer Variability]] | [[Orthogonal Validation|Orthogonal Validation]] |  [[Manual Review Validation|Manual Review Validation]] | [[Re-review Analysis|Re-review Analysis]]<br>
 
 Chapter 4 - DeepSVR Example: <br>
-[[DeepSVR Installation|DeepSVR Installation]] | [[Create the Classifier|Create the Classifier]] | [[Prepare Data|Prepare Data]] | [[Classify Data|Classify Data]]<br>
+[[DeepSVR Installation|DeepSVR Installation]] | [[Create the Classifier|Create the Classifier]] | [[Prepare Data|Prepare Data]] | [[Classify Data|Classify Data]] | [[Re-Train Model|Re-Train Model]]<br>
 
 Chapter 5 - Usage Documents: <br>
 [[DeepSVR Installation|DeepSVR Installation]] | [[Usage Documents|Usage Documents]]<br>
