@@ -4,13 +4,6 @@
 ### USAGE: 
 **deepsvr classify_data [OPTIONS]**
 
-| command  | full command  | type  |  description |
-|---|---|---|---|
-| -h  | --help  |   | Show this message and exit.  |
-| -pdp  | --prepared-data-path  |  TEXT | Specify the 'train.pkl' file produced by the 'prepare_data' to perform inference on. Ignore the call.pkl used in training classifiers. |
-| -mfp  | --model-file-path  | TEXT  | Specify the file path for the model json file. Created by the train_classifier command.  |
-| -mwp  |  --model-weights-path | TEXT  | Specify the file path for the model weights file. Created by the train_classifier command.  |
-| -pop  |  --predictions-out-path |  TEXT | Specify the file path for the predictions tab separated file.  |
 
 
 
