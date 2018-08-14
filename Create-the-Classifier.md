@@ -39,21 +39,23 @@ The Path to Original Call Files (i.e., --label-file-path, -lfp) should be a path
 The Path for Model / Weights Output (i.e., --model-out-file-path, -mop; and --weights-out-file-path, -wop) should be a path that directs the command to where the two outputs will be stored. These outputs will be called in subsequent commands to classify your own data.
 <br>
 
-### Example: 
+### Example  
 
 We have provided a tutorial for training a deep learning model using the 41,832 variants described in the manuscript. To create this model, please follow the commands below:  
 
-* For the **Training File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Training Data Pickle File](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/create_classifier/) 
+* For the **Original Training File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Original Training File](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/create_classifier/) 
   
-* For the **Label File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Calls Pickle File](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/create_classifier/) 
+* For the **Original Call Files Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Original Call Files](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/create_classifier/) 
 
-First, we must create an output file path for the H5 weights and the JSON model. We recommend making a directory called model:  
+* For the **Path for Model / Weights Output**, we recommend making a `model/` directory in the `DeepSVR/deepsvr/tests/` directory.
+
+Execute the following commands to make a new model directory:
 
 `cd DeepSVR/deepsvr/tests/`  
 
 `mkdir model/`  
 
-Next, we can train the classifier using the training_data_features.pkl and the training_data_call.pkl labels, which will be stored in the model/ directory:  
+Next, we can train the classifier using the training_data_features.pkl and the training_data_call.pkl labels. The output from this command will be stored in the model/ directory:  
 
 `deepsvr train_classifier -tfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_features.pkl -lfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_call.pkl -mop model/ -wop model/`
 <br>
