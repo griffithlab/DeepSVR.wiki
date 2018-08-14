@@ -1,5 +1,3 @@
-## Create a Deep Learning Classifier
-
 After DeepSVR has been successfully installed on your computer, the next step is to train a machine learning classifier that can be used to classify your own data. Creating a machine learning classifier takes three inputs:
 
 * Training File Path
