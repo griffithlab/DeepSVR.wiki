@@ -33,7 +33,9 @@ The Path for Predictions Output (i.e., --predictions-out-path, -pop) should be a
 
 We have provided a tutorial for classifying variants using the variants on Chr22 of the tst1 breast cancer cell line. To classify these variants, please follow the command below:  
 
-`deepsvr classify_data -pdp test/train.pkl -mfp model/deepsvr_model.json -mwp model/deepsvr_model_weights.h5 -pop predictions.tsv`
+```
+deepsvr classify_data -pdp test/train.pkl -mfp model/deepsvr_model.json -mwp model/deepsvr_model_weights.h5 -pop predictions.tsv
+```
 <br>
 
 ### Output Files
