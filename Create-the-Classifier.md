@@ -1,6 +1,6 @@
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Create_Classifier_Header.jpg)
 
-Chapter 4.2 - Creating the Classifier will describe the steps required to create the Deep Learning Classifier using the original data described in the manuscript. We will first give background on building a deep learning model to automate somatic variant refinement. This includes describing the features and labels that are important for this module. We will then describe the input files that will be used to create the classifier. We also provide an example of how to build the deep learning model using data derived from this GitHub. Finally, we will describe the output files that will be used to classify your data in subsequent chapters.
+**Chapter 4.2 - Creating the Classifier**: In this module, we will describe the steps required to create the Deep Learning Classifier using the original data described in the manuscript. We will first give background on building a deep learning model to automate somatic variant refinement. This includes describing the features and labels that are important for this module. We will then describe the input files that will be used to create the classifier. We also provide an example of how to build the deep learning model using data derived from this GitHub. Finally, we will describe the output files that will be used to classify your data in subsequent chapters.
 <br>
 
 ### Introduction to the Deep Learning Classifier
@@ -51,13 +51,18 @@ We have provided a tutorial for training a deep learning model using the 41,832 
 
 Execute the following commands to make a new model directory:
 
-`cd DeepSVR/deepsvr/tests/`  
+```
+cd DeepSVR/deepsvr/tests/ 
 
-`mkdir model/`  
+mkdir model/
+
+``` 
 
 Next, we can train the classifier using the training_data_features.pkl and the training_data_call.pkl labels. The output from this command will be stored in the model/ directory:  
 
-`deepsvr train_classifier -tfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_features.pkl -lfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_call.pkl -mop model/ -wop model/`
+```
+deepsvr train_classifier -tfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_features.pkl -lfp DeepSVR/deepsvr/tests/test_data/create_classifier/training_data_call.pkl -mop model/ -wop model/
+```
 <br>
 
 ### Output Files
