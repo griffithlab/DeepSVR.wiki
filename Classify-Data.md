@@ -37,7 +37,6 @@ We have provided a tutorial for classifying variants using the variants on Chr22
 ```
 deepsvr classify_data -pdp test/train.pkl -mfp model/deepsvr_model.json -mwp model/deepsvr_model_weights.h5 -pop predictions.tsv
 ```
-<br>
 
 ### Output Files
 
@@ -48,6 +47,7 @@ INSERT PICTURE
 Each row in the output file represents a variant. For each variant, the first three columns are predictions for the three types of calls (Somatic, Ambiguous, Fail). The next column is the maximum prediction for all three calls. The final column is the final call determined by the model.
 
 * Tab-separated Predictions File (predictions.tsv)
+<br>
 
 ### Accuracy Assessment
 
