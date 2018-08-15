@@ -55,7 +55,6 @@ Execute the following commands to make a new model directory:
 cd DeepSVR/deepsvr/tests/ 
 
 mkdir model/
-
 ``` 
 
 Next, we can train the classifier using the training_data_features.pkl and the training_data_call.pkl labels. The output from this command will be stored in the model/ directory:  
