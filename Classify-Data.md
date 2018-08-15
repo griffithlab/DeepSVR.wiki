@@ -1,15 +1,47 @@
-## Classify Data
-`deepsvr classify_data --help`
+![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_Header.jpg)
 
-### USAGE: 
-**deepsvr classify_data [OPTIONS]**
+**Chapter 4.3 - Classify Data**: In this module, we will describe the steps required to classify Inference variants using the Original Classifier. We will first give background on automated somatic variant refinement. This includes describing somatic variant refinement using manual review. We will then describe the input files that will be used to classify inference variants and provide an example of how to run the command. Finally, we will describe the output files that will be derived and how to analyze these output files for accuracy.
+<br>
+
+### Introduction to the Classifying Variants
+
+INSERT
+
+<br>
+
+### Input Files
+
+* Path to Prepared Data
+* Path to Model / Weights Files
+* Path for Predictions Output
+
+#### Command Input 1: Path to Prepared Data
+
+The Path to Prepared Data (i.e., --prepared-data-path, -pdp) should be a path that directs the command to where the training pickle files is stored. This training pickle file was created in Chapter 4.3 when we Prepared Inference Data.
+
+#### Command Input 2: Path to Model / Weights Files
+
+The Path for Model / Weights Files (i.e., --model-file-path, -mfp; and --model-weights-path, -mwp) should be a path that directs the command to where the model and weights are stored. This path was created in Chapter 4.2 when we Created the Original Model using original prepared pickle files.
+
+#### Command Input 3: Path for Predictions Output
+
+The Path for Predictions Output (i.e., --predictions-out-path, -pop) should be a path that directs the command to where the prediction output will be stored.
+<br>
 
 
+### Example  
 
+We have provided a tutorial for classifying variants using the variants on Chr22 of the tst1 breast cancer cell line. To classify these variants, please follow the command below:  
 
-### EXAMPLE: 
 `deepsvr classify_data -pdp test/train.pkl -mfp model/deepsvr_model.json -mwp model/deepsvr_model_weights.h5 -pop predictions.tsv`
+<br>
 
+### Output Files
 
-### OUTPUT: 
-1) **predictions.tsv** - Tab separated file with output predictions for three labels (Somatic, Ambiguous, Fail), Maximum prediction, and Final Call.
+Execution of these commands will result in one output. This output is a tab separated file:
+
+INSERT PICTURE
+
+Each row in the output file represents a variant. For each variant, the first three columns are predictions for the three types of calls (Somatic, Ambiguous, Fail). The next column is the maximum prediction for all three calls. The final column is the final call determined by the model.
+
+* Tab-separated Predictions File (predictions.tsv)
