@@ -5,7 +5,9 @@
 
 ### Introduction to the Classifying Variants
 
-INSERT
+Variant classification is set to emulate somatic variant refinement via manual review. As mentioned, our group has published a [Manual Review Standard Operating Procedure (SOP)](https://www.biorxiv.org/content/early/2018/02/21/266262) to standardize somatic variant refinement. We used this SOP to create the labels for training the classifier and output labels reflect the three calls used during manual review (Somatic, Ambiguous, Fail).* In this module, we will use the original classifier to predict calls for inference variants. We will then assess the accuracy of these calls compared to manual review labels provided by individuals who performed manual review on the inference data. Given that accuracy depends on correct gold-standard manual review lables, we recommend that individuals using this tool are familiar with the manual review SOP.
+
+*_Note: Germline Calls were merged into one fail class_
 
 <br>
 
@@ -40,7 +42,7 @@ deepsvr classify_data -pdp test/train.pkl -mfp model/deepsvr_model.json -mwp mod
 
 ### Output Files
 
-Execution of these commands will result in one output. This output is a tab separated file:
+Execution of these commands will result in one output. This output is a tab-delimitated predictions file:
 
 INSERT PICTURE
 
