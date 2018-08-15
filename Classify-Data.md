@@ -48,3 +48,18 @@ INSERT PICTURE
 Each row in the output file represents a variant. For each variant, the first three columns are predictions for the three types of calls (Somatic, Ambiguous, Fail). The next column is the maximum prediction for all three calls. The final column is the final call determined by the model.
 
 * Tab-separated Predictions File (predictions.tsv)
+
+### Accuracy Assessment
+
+To assess accuracy of the predictions from the classifier, we can use the Jupyter Notebook provided in INSERT LOCATION. To access this notebook open a terminal, go to the `INSERT DIRECTORY` and execute the following command:
+
+```
+jupyter notebook
+```
+
+You will be prompted to a screen that looks similar to the one shown below:
+
+INSERT PICTURE
+
+Open the provided Jupyter Notebook entitled INSERT TITLE.
+
