@@ -46,9 +46,13 @@ We have provided a tutorial for preparing Inference Pickle Files that can be use
 
 Execute the following commands to make a new test directory:
 
-`mkdir test/`  
+```
+mkdir test/
+```
   
-`deepsvr prepare_data --header --no-skip_bam_readcount -sfp DeepSVR/deepsvr/tests/test_data/prepare_data/samples.tsv -odp test/`
+```
+deepsvr prepare_data --header --no-skip_bam_readcount -sfp DeepSVR/deepsvr/tests/test_data/prepare_data/samples.tsv -odp test/
+```
 
 ### Output Files
 
