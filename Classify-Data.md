@@ -51,15 +51,19 @@ Each row in the output file represents a variant whereby the index indicates the
 
 ### Accuracy Assessment
 
-To assess accuracy of the predictions from the classifier, we can use the Jupyter Notebook provided in INSERT LOCATION. To access this notebook open a terminal, go to the `INSERT DIRECTORY` and execute the following command:
+To assess accuracy of the predictions from the classifier, we can use the Jupyter Notebook provided in `DeepSVR/deepsvr/tests/test_data/`. To access this notebook open a terminal and execute the following commands:
 
 ```
+cd test_data/
 jupyter notebook
 ```
+The terminal should open a browser and indicate the URL that can be used to visualize the browser:
 
-You will be prompted to a screen that looks similar to the one shown below:
+![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_2.jpg)
 
-INSERT PICTURE
+Open the provided Jupyter Notebook entitled "Analyze Predictions.ipynb":
 
-Open the provided Jupyter Notebook entitled INSERT TITLE.
+![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_3.jpg)
+
+
 
