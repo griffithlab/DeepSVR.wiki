@@ -42,9 +42,9 @@ deepsvr classify_data -pdp test/train.pkl -mfp model/deepsvr_model.json -mwp mod
 
 Execution of these commands will result in one output. This output is a tab-delimitated predictions file:
 
-INSERT PICTURE
+![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_1.jpg)
 
-Each row in the output file represents a variant. For each variant, the first three columns are predictions for the three types of calls (Somatic, Ambiguous, Fail). The next column is the maximum prediction for all three calls. The final column is the final call determined by the model.
+Each row in the output file represents a variant whereby the index indicates the variant being classified. For each variant, the first three columns are predictions for the three types of calls (Ambiguous, Fail, Somatic), and the fourth column is the maximum prediction for all three calls. The final column is the final label (A=Ambiguous, F=Fail, S=Somatic) determined by the model.
 
 * Tab-separated Predictions File (predictions.tsv)
 <br>
