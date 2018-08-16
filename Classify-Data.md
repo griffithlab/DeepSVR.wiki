@@ -65,5 +65,9 @@ Open the provided Jupyter Notebook entitled "Analyze Predictions.ipynb":
 
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_3.jpg)
 
+Subsequently, you must add the input files for accuracy analysis. This includes editing the text as directed below:
+
+![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_4.jpg)
+
 
 
