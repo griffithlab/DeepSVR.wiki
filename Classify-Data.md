@@ -51,7 +51,7 @@ Each row in the output file represents a variant whereby the index indicates the
 
 ### Accuracy Assessment
 
-To assess accuracy of the predictions from the classifier, we can use the Jupyter Notebook provided in `DeepSVR/deepsvr/tests/test_data/`. To access this notebook open a terminal and execute the following commands:
+To assess accuracy of the predictions from the classifier, we can use the [Analyze Predictions.ipynb Jupyter Notebook](https://github.com/griffithlab/DeepSVR/blob/master/deepsvr/tests/test_data/Analyze%20Predictions.ipynb). To access this notebook open a terminal and execute the following commands:
 
 ```
 cd test_data/
