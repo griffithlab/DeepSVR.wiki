@@ -69,5 +69,9 @@ After opening the "Analyze Predictions.ipynb", you will be prompted to designate
 
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_4.jpg)
 
+Once the inputs have been updated in the Jupyter Notebook, click the "Kernal" option and select, "Restart & Run All". This will produce a ROC curve, Reliability Diagrams, and Output Distributions for your predictions when compared to the original manual review calls.
+
+![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_5.jpg)
+
 
 
