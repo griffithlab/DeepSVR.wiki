@@ -65,7 +65,7 @@ Open the provided Jupyter Notebook entitled "Analyze Predictions.ipynb":
 
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_3.jpg)
 
-Subsequently, you must add the input files for accuracy analysis. This includes editing the text as directed below:
+After opening the "Analyze Predictions.ipynb", you will be prompted to designate the input files for analysis. This requires inputting a prediction file and inputting a call file. If you have been following the tutorial thus far, the path to the predictions input will be, '../predictions.tsv' and the path to the calls pickle file will be, '../test/call.pkl'. We have provided screen shots of the initial notebook upon opening and the required format for analysis:
 
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_4.jpg)
 
