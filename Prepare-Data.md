@@ -51,7 +51,7 @@ mkdir test/
 ```
   
 ```
-deepsvr prepare_data --header --no-skip_bam_readcount -sfp DeepSVR/deepsvr/tests/test_data/prepare_data/samples.tsv -odp test/
+deepsvr prepare_data --header --no-skip_bam_readcount -sfp test_data/prepare_data/samples.tsv -odp test/
 ```
 
 ### Output Files
