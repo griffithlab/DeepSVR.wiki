@@ -47,20 +47,20 @@ We have provided a tutorial for training a deep learning model using the 41,832 
   
 * For the **Original Call Files Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Original Call Files](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/create_classifier/) 
 
-* For the **Path for Model / Weights Output**, we recommend making a `model/` directory in the `DeepSVR/deepsvr/tests/` directory.
+* For the **Path for Model / Weights Output**, we recommend making an `original_model/` directory in the `DeepSVR/deepsvr/tests/` directory.
 
 Execute the following commands to make a new model directory:
 
 ```
 cd DeepSVR/deepsvr/tests/ 
 
-mkdir model/
+mkdir original_model/
 ``` 
 
 Next, we can train the classifier using the training_data_features.pkl and the training_data_call.pkl labels. The output from this command will be stored in the model/ directory:  
 
 ```
-deepsvr train_classifier -tfp test_data/create_classifier/training_data_features.pkl -lfp test_data/create_classifier/training_data_call.pkl -mop model/deepsvr_model.json -wop model/deepsvr_model_weights.h5
+deepsvr train_classifier -tfp test_data/create_classifier/training_data_features.pkl -lfp test_data/create_classifier/training_data_call.pkl -mop original_model/deepsvr_model.json -wop original_model/deepsvr_model_weights.h5
 ```
 <br>
 
@@ -68,5 +68,5 @@ deepsvr train_classifier -tfp test_data/create_classifier/training_data_features
 
 Execution of these commands will result in two outputs. The first is a [JavaScript Object Notation File](https://en.wikipedia.org/wiki/JSON) (.json), which stores model characteristics. The second is a [Hierarchical Data Format File](https://en.wikipedia.org/wiki/Hierarchical_Data_Format) (.h5), which stores classifier weights. The model output file path is a path to the place where you want to store these files.
 
-* JSON Model (model/deepsvr_model.json)
-* Model Weights (model/deepsvr_model_weights.h5)
+* JSON Model (original_model/deepsvr_model.json)
+* Model Weights (original_model/deepsvr_model_weights.h5)
