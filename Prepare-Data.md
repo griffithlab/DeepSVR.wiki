@@ -42,16 +42,16 @@ We have provided a tutorial for preparing Inference Pickle Files that can be use
 
 * For the **Sample File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Inference Raw Data](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/prepare_data) 
   
-* For the **Output Directory Path**, we recommend making a `test/` directory in the `DeepSVR/deepsvr/tests/` directory.
+* For the **Output Directory Path**, we recommend making an `inference/` directory in the `DeepSVR/deepsvr/tests/` directory.
 
 Execute the following commands to make a new test directory:
 
 ```
-mkdir test/
+mkdir inference/
 ```
   
 ```
-deepsvr prepare_data --header --no-skip_bam_readcount -sfp test_data/prepare_data/samples.tsv -odp test/
+deepsvr prepare_data --header --no-skip_bam_readcount -sfp test_data/prepare_data/samples.tsv -odp inference/
 ```
 
 ### Output Files
