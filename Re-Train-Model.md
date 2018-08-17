@@ -36,9 +36,9 @@ If this was successful, you will see ">>>" in the command line. Once you have ac
 ```
 import pandas as pd
 
-pd.concat([pd.read_pickle('test_data/create_classifier/training_data_features.pkl'), pd.read_pickle('test/train.pkl')]).to_pickle('augmented_training_data/augmented_train.pkl')
+pd.concat([pd.read_pickle('test_data/create_classifier/training_data_features.pkl'), pd.read_pickle('inference/train.pkl')]).to_pickle('augmented_training_data/augmented_train.pkl')
 
-pd.concat([pd.read_pickle('test_data/create_classifier/training_data_call.pkl'), pd.read_pickle('test/call.pkl')]).to_pickle('augmented_training_data/augmented_call.pkl')
+pd.concat([pd.read_pickle('test_data/create_classifier/training_data_call.pkl'), pd.read_pickle('inference/call.pkl')]).to_pickle('augmented_training_data/augmented_call.pkl')
 ```
 
 To exit python, hold down control and type "d".
@@ -57,6 +57,6 @@ deepsvr train_classifier -tfp augmented_training_data/augmented_train.pkl -lfp a
 
 We will then use the `deepsvr classify_data` to reassess model performance with inclusion of the new tst1 data:
 
-```deepsvr classify_data -pdp test/train.pkl -mfp augmented_model/deepsvr_model.json -mwp augmented_model/deepsvr_model_weights.h5 -pop augmented_predictions.tsv```
+```deepsvr classify_data -pdp inference/train.pkl -mfp augmented_model/deepsvr_model.json -mwp augmented_model/deepsvr_model_weights.h5 -pop augmented_predictions.tsv```
 
 Finally, you can assess the improved performance by using the [Analyze Predictions.ipynb Jupyter Notebook](https://github.com/griffithlab/DeepSVR/blob/master/deepsvr/tests/test_data/Analyze%20Predictions.ipynb). Instructions for this process can be found in the [Classify Data Sub-Chapter](https://github.com/griffithlab/DeepSVR/wiki/Classify-Data).
