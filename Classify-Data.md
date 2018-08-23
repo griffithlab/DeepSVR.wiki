@@ -1,6 +1,6 @@
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_Header.jpg)
 
-**Chapter 4.3 - Classify Data**: In this module, we will describe the steps required to classify Inference variants using the Original Classifier. We will first give background on automated somatic variant refinement. This includes describing somatic variant refinement using manual review. We will then describe the input files that will be used to classify inference variants and provide an example of how to run the command. Finally, we will describe the output files and how to analyze them for accuracy.
+**Chapter 4.5 - Classify Data**: In this module, we will describe the steps required to classify Inference variants using the Original Classifier. We will first give background on automated somatic variant refinement. This includes describing somatic variant refinement using manual review. We will then describe the input files that will be used to classify inference variants and provide an example of how to run the command. Finally, we will describe the output files and how to analyze them for accuracy.
 <br>
 
 ### Introduction to the Classifying Variants
