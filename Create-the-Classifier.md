@@ -1,6 +1,6 @@
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Create_Classifier_Header.jpg)
 
-**Chapter 4.2 - Creating the Classifier**: In this module, we will describe the steps required to create the Deep Learning Classifier using the original data described in the manuscript. We will first give background on building a deep learning model to automate somatic variant refinement. This includes describing the features and labels that are important for this module. We will then describe the input files that will be used to create the classifier. We also provide an example of how to build the deep learning model using data derived from this GitHub. Finally, we will describe the output files that will be used to classify your data in subsequent chapters.
+**Chapter 4.3 - Creating the Classifier**: In this module, we will describe the steps required to create the Deep Learning Classifier using the original data described in the manuscript. We will first give background on building a deep learning model to automate somatic variant refinement. This includes describing the features and labels that are important for this module. We will then describe the input files that will be used to create the classifier. We also provide an example of how to build the deep learning model using data derived from this GitHub. Finally, we will describe the output files that will be used to classify your data in subsequent chapters.
 <br>
 
 ### Introduction to the Deep Learning Classifier
