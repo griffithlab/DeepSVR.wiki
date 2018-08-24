@@ -1,6 +1,6 @@
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Prepare_Data_Header.jpg)
 
-**Chapter 4.4 - Prepare Data**: In this module we will describes the steps required to prepare inference data for deep learning model classification. We will first give background on the prepare data commend for classifier development and model assessment. We will then describe input files used to prepare inference data. We will provide an example of how to prepare inference data for classification and finally, we will describe the output files that will be used in subsequent chapters.
+**Chapter 4.4 - Prepare Data**: In this module we will describes the steps required to prepare inference data for deep learning model classification. We will first give background on the prepare data command for classifier development and model assessment. We will then describe input files used to prepare inference data. We will provide an example of how to prepare inference data for classification and finally, we will describe the output files that will be used in subsequent chapters.
 <br>
 
 ### Introduction to preparing your own data for classification
