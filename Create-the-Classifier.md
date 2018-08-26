@@ -36,7 +36,7 @@ The Path to Original Call Files (i.e., --label-file-path, -lfp) should be a path
 
 #### Command Input 3: Path for Model / Weights Output
 
-The Path for Model / Weights Output (i.e., --model-out-file-path, -mop; and --weights-out-file-path, -wop) should be a path that directs the command to where the two outputs will be stored. The file names designated in this option will be the ultimates names of the files. In this example, we have chosen to call the model, "deepsvr_model.json" and the weights, "deepsvr_model_weights.h5". These outputs will be called in subsequent commands to classify your own data.
+The Path for Model / Weights Output (i.e., --model-out-file-path, -mop; and --weights-out-file-path, -wop) should be a path that directs the command to where the two outputs will be stored. The file names designated in this option will be the ultimate names of the files. In this example, we have chosen to call the model, "deepsvr_model.json" and the weights, "deepsvr_model_weights.h5". These outputs will be called in subsequent commands to classify your own data.
 <br>
 
 ### Example  
