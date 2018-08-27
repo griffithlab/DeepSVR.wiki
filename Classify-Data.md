@@ -22,7 +22,7 @@ The Path to Prepared Data (i.e., --prepared-data-path, -pdp) should be a path th
 
 #### Command Input 2: Path to Model / Weights Files
 
-The Path for Model / Weights Files (i.e., --model-file-path, -mfp; and --model-weights-path, -mwp) should be a path that directs the command to where the model and weights are stored. This path was created in Chapter 4.2 when we Created the Original Model using original prepared pickle files.
+The Path for Model / Weights Files (i.e., --model-file-path, -mfp; and --model-weights-path, -mwp) should be a path that directs the command to where the model and weights are stored. This path was created in Chapter 4.3 when we Created the Original Model using original prepared pickle files.
 
 #### Command Input 3: Path for Predictions Output
 
