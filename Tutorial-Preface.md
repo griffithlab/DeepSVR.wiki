@@ -1,5 +1,5 @@
 
-## Chapter 4.1 - Tutorial Preface: 
+## Chapter 4.1 - Tutorial Preface
 Chapter 4 of this Wiki is a guide to using DeepSVR. While the classifier has many uses and can be tailored to your specific experimental and analytical needs, the subchapters of this Wiki are a detailed walkthrough to building the classifier using the original 41,000 variants described in the manuscript, followed by classification of variants on Chr22 of the breast cancer cell line tst1. The original 41,000 variants used to train the model are referred to as the Original Data, while the variants of tst1 are referred to as the Inference Data. 
 
 To build the classifier using the Original Data and classify your own data, simply replace the tst1 Inference Data with your somatic variants. This tutorial is designed to facilitate a novice programmer using the deep learning model to classify their own putative somatic variants. Each subchapter walks through the necessary commands, their required inputs, and the generated output files.  
