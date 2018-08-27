@@ -21,7 +21,7 @@ As mentioned in the manuscript, we recommend performing manual review on approxi
 
 ### Example  
 
-We have provided a tutorial for re-training a deep learning model using the original 41,832 variants described in the manuscript and the Tst1 Inference variants from previous chapter. To create this improved model, please follow the commands below:  
+We have provided a tutorial for re-training a deep learning model using the original 41,832 variants described in the manuscript and the Tst1 Inference variants from the previous chapter. To create this improved model, please follow the commands below:  
 
 The first step is to concatenate the Inference Training File with the Original Training File. First ensure that you are in the `DeepSVR/deepsvr/tests/` directory. We recommend creating a new directory for the augmented prepared data files:
 
