@@ -57,7 +57,7 @@ To assess accuracy of the predictions from the classifier, we can use the [Analy
 cd test_data/
 jupyter notebook
 ```
-The terminal should open a browser and indicate the URL that can be used to visualize the browser:
+The terminal should open a browser and indicate the URL that can be used to visualize in the browser:
 
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_2.jpg)
 
