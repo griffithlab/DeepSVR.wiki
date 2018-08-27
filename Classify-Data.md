@@ -18,7 +18,7 @@ Variant classification is set to emulate somatic variant refinement via manual r
 
 #### Command Input 1: Path to Prepared Data
 
-The Path to Prepared Data (i.e., --prepared-data-path, -pdp) should be a path that directs the command to where the training pickle files is stored. This training pickle file was created in Chapter 4.3 when we Prepared Inference Data.
+The Path to Prepared Data (i.e., --prepared-data-path, -pdp) should be a path that directs the command to where the training pickle files is stored. This training pickle file was created in Chapter 4.4 when we Prepared Inference Data.
 
 #### Command Input 2: Path to Model / Weights Files
 
