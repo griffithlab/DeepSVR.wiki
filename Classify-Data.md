@@ -74,4 +74,4 @@ Once the inputs have been updated in the Jupyter Notebook, click the "Kernal" op
 ![](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/Classify_Data_5.jpg)
 
 
-Tips for understanding your outputted ROC curve can be found using the [SciKit - Python Machine learning module (http://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_curve.html).
+Tips for understanding your outputted ROC curve can be found using the [SciKit - Python Machine learning module] (http://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_curve.html).
