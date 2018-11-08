@@ -60,7 +60,7 @@ mkdir original_model/
 Next, we can train the classifier using the training_data_features.pkl and the training_data_call.pkl labels. The output from this command will be stored in the model/ directory:  
 
 ```
-deepsvr train_classifier -tfp test_data/create_classifier/training_data_features.pkl -lfp test_data/create_classifier/training_data_call.pkl -mop original_model/deepsvr_model.json -wop original_model/deepsvr_model_weights.h5
+deepsvr train-classifier -tfp test_data/create_classifier/training_data_features.pkl -lfp test_data/create_classifier/training_data_call.pkl -mop original_model/deepsvr_model.json -wop original_model/deepsvr_model_weights.h5
 ```
 <br>
 
