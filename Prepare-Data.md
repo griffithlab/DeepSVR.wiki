@@ -40,9 +40,9 @@ The Path to Output Directory (i.e., --output-directory-path, -odp) should be a p
 
 We have provided a tutorial for preparing Inference Pickle Files that can be used for variant classification. To prepare data for tst1, please follow the commands below:  
 
-* For the **Sample File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Inference Raw Data](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/prepare_data) 
+* For the **Sample File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Inference Raw Data](https://github.com/griffithlab/DeepSVR/tree/master/wiki_figures/prepare_data) 
   
-* For the **Output Directory Path**, we recommend making an `inference/` directory in the `DeepSVR/deepsvr/tests/` directory.
+* For the **Output Directory Path**, we recommend making an `inference/` directory in the `DeepSVR/tree/master/wiki_figures/` directory.
 
 Execute the following commands to make a new test directory:
 
@@ -51,7 +51,7 @@ mkdir inference/
 ```
   
 ```
-deepsvr prepare_data --header --no-skip_bam_readcount -sfp test_data/prepare_data/samples.tsv -odp inference/
+deepsvr prepare_data --header --no-skip_bam_readcount -sfp prepare_data/samples.tsv -odp inference/
 ```
 
 ### Output Files
