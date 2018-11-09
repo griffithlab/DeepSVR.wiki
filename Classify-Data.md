@@ -5,7 +5,7 @@
 
 ### Introduction to the Classifying Variants
 
-Variant classification is set to emulate somatic variant refinement via manual review. As mentioned, our group has published a [Manual Review Standard Operating Procedure (SOP)](https://www.biorxiv.org/content/early/2018/02/21/266262) to standardize somatic variant refinement. We used this SOP to create the labels for training the classifier and output labels reflect the three calls used during manual review (Somatic, Ambiguous, Fail).* In this module, we will use the original classifier to predict calls for inference variants. We will then assess the accuracy of these calls compared to manual review labels provided by individuals who performed manual review on the inference data. Given that accuracy depends on correct gold-standard manual review lables, we recommend that individuals using this tool are familiar with the manual review SOP.
+Variant classification is set to emulate somatic variant refinement via manual review. As mentioned, our group has published a [Manual Review Standard Operating Procedure (SOP)](https://www.nature.com/articles/s41436-018-0278-z) to standardize somatic variant refinement. We used this SOP to create the labels for training the classifier and output labels reflect the three calls used during manual review (Somatic, Ambiguous, Fail).* In this module, we will use the original classifier to predict calls for inference variants. We will then assess the accuracy of these calls compared to manual review labels provided by individuals who performed manual review on the inference data. Given that accuracy depends on correct gold-standard manual review labels, we recommend that individuals using this tool are familiar with the manual review SOP.
 
 *_Note: Germline Calls were merged into one fail class_
 <br>
@@ -51,7 +51,7 @@ Each row in the output file represents a variant whereby the index indicates the
 
 ### Accuracy Assessment
 
-To assess accuracy of the predictions from the classifier, we can use the [Analyze Predictions.ipynb Jupyter Notebook](https://github.com/griffithlab/DeepSVR/blob/master/deepsvr/tests/test_data/Analyze%20Predictions.ipynb). To access this notebook open a terminal and execute the following commands:
+To assess accuracy of the predictions from the classifier, we can use the [Analyze Predictions.ipynb Jupyter Notebook](https://github.com/griffithlab/DeepSVR/tree/master/wiki_figures/Analyze%20Predictions.ipynb). To access this notebook open a terminal and execute the following commands:
 
 ```
 cd test_data/
