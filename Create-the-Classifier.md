@@ -43,16 +43,16 @@ The Path for Model / Weights Output (i.e., --model-out-file-path, -mop; and --we
 
 We have provided a tutorial for training a deep learning model using the 41,832 variants described in the manuscript. To create this model, please follow the commands below:  
 
-* For the **Original Training File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Original Training File](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/create_classifier/) 
+* For the **Original Training File Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Original Training File](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/create_classifier/) 
   
-* For the **Original Call Files Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Original Call Files](https://github.com/griffithlab/DeepSVR/tree/master/deepsvr/tests/test_data/create_classifier/) 
+* For the **Original Call Files Path**, we recommend using the data provided in the DeepSVR GitHub Repository: [Original Call Files](https://github.com/griffithlab/DeepSVR/blob/master/wiki_figures/create_classifier/) 
 
 * For the **Path for Model / Weights Output**, we recommend making an `original_model/` directory in the `DeepSVR/deepsvr/tests/` directory.
 
 Execute the following commands to make a new model directory:
 
 ```
-cd DeepSVR/deepsvr/tests/ 
+cd DeepSVR/wiki_figures/
 
 mkdir original_model/
 ``` 
@@ -60,7 +60,7 @@ mkdir original_model/
 Next, we can train the classifier using the training_data_features.pkl and the training_data_call.pkl labels. The output from this command will be stored in the model/ directory:  
 
 ```
-deepsvr train-classifier -tfp test_data/create_classifier/training_data_features.pkl -lfp test_data/create_classifier/training_data_call.pkl -mop original_model/deepsvr_model.json -wop original_model/deepsvr_model_weights.h5
+deepsvr train-classifier -tfp /create_classifier/training_data_features.pkl -lfp /create_classifier/training_data_call.pkl -mop original_model/deepsvr_model.json -wop original_model/deepsvr_model_weights.h5
 ```
 <br>
 
