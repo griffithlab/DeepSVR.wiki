@@ -1,6 +1,6 @@
 ### Assemble Data for Model Development
 
-*Note: These data are not available due to compliance reasons, for more information on how data was assembled, please contact the authors*
+## *Note: These data are not available due to compliance reasons, for more information on how data was assembled, please contact the authors*
 
 **Notebooks**: 
 * Add project specific features.ipynb - Add disease and reviewer information to analysis
