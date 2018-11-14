@@ -1,7 +1,7 @@
 ### Assemble Data for Model Development
 
 **Notebooks**: 
-* [Add project specific features.ipynb](https://github.com/griffithlab/manual_review_classifier/blob/master/notebooks/Add%20project%20specific%20features.ipynb) - 
+* [Add project specific features.ipynb](https://github.com/griffithlab/DeepSVR/blob/master/notebooks/Add%20project%20specific%20features.ipynb) - 
 Add disease and reviewer information to analysis
 * [Duplicate analysis.ipynb](https://github.com/griffithlab/manual_review_classifier/blob/master/notebooks/Duplicate%20analysis.ipynb) - 
 Preform pairwise comparisons between mutations in every sample to ensure that samples that are duplicated between projects with not confound subsequent analysis.
