@@ -51,7 +51,7 @@ mkdir inference/
 ```
   
 ```
-deepsvr prepare_data --header --no-skip_bam_readcount -sfp prepare_data/samples.tsv -odp inference/
+deepsvr prepare-data --header --no-skip_bam_readcount -sfp prepare_data/samples.tsv -odp inference/
 ```
 
 ### Output Files
