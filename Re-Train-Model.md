@@ -52,11 +52,11 @@ The next step is to create a new classifier using the augmented data. We recomme
 We will now use the `deepsvr train-classifier` command to make a new model using the augmented data:
 
 ```
-deepsvr train_classifier -tfp augmented_training_data/augmented_train.pkl -lfp augmented_training_data/augmented_call.pkl -mop augmented_model/deepsvr_model.json -wop augmented_model/deepsvr_model_weights.h5
+deepsvr train-classifier -tfp augmented_training_data/augmented_train.pkl -lfp augmented_training_data/augmented_call.pkl -mop augmented_model/deepsvr_model.json -wop augmented_model/deepsvr_model_weights.h5
 ```
 
-We will then use the `deepsvr classify_data` to reassess model performance with inclusion of the new tst1 data:
+We will then use the `deepsvr classify-data` to reassess model performance with inclusion of the new tst1 data:
 
-```deepsvr classify_data -pdp inference/train.pkl -mfp augmented_model/deepsvr_model.json -mwp augmented_model/deepsvr_model_weights.h5 -pop augmented_predictions.tsv```
+```deepsvr classify-data -pdp inference/train.pkl -mfp augmented_model/deepsvr_model.json -mwp augmented_model/deepsvr_model_weights.h5 -pop augmented_predictions.tsv```
 
 Finally, you can assess the improved performance by using the [Analyze Predictions.ipynb Jupyter Notebook](https://github.com/griffithlab/DeepSVR/tree/master/wiki_figures/Analyze%20Predictions.ipynb). Instructions for this process can be found in the [Classify Data Sub-Chapter](https://github.com/griffithlab/DeepSVR/wiki/Classify-Data).
