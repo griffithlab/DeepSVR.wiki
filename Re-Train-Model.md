@@ -49,7 +49,7 @@ The next step is to create a new classifier using the augmented data. We recomme
 
 `mkdir augmented_model`
 
-We will now use the `deepsvr train_classifier` command to make a new model using the augmented data:
+We will now use the `deepsvr train-classifier` command to make a new model using the augmented data:
 
 ```
 deepsvr train_classifier -tfp augmented_training_data/augmented_train.pkl -lfp augmented_training_data/augmented_call.pkl -mop augmented_model/deepsvr_model.json -wop augmented_model/deepsvr_model_weights.h5
